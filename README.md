@@ -26,16 +26,16 @@
     - 🤖 Developing Agentic AI solutions for intelligent manufacturing and workflow automation
 
 📜 Career
-- 💻 **Manufacturing Software Engineering**
-  - Semiconductor equipment control, data traceability and equipment analysis systems
-- 📊 **Data Science & Machine Learning**
-  - Equipment failure prediction, process data analytics and deep learning-based quality inspection
 - 🤖 **AI Solution Development**
   - Translating manufacturing challenges into practical AI solutions and Agentic AI applications
+- 📊 **Data Science & Machine Learning**
+  - Equipment failure prediction, process data analytics and deep learning-based quality inspection
+- 💻 **Manufacturing Software Engineering**
+  - Semiconductor equipment control, data traceability and equipment analysis systems
 
 🎓 Learning & Background
-- 📅 FE Leader(Equipment S/W) Program (2012)
 - 🎓 Seoul National University – Samsung DS2 Program(2018)
+- 📅 FE Leader(Equipment S/W) Program (2012)
 - 🔬 20 Years of Semiconductor Manufacturing & Software Engineering Experience
 
 📢 Lectures & Mentoring
