@@ -66,6 +66,14 @@
 
 ### 🛠️ My tech stack
 
+AI Coding / Agentic Development
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCode-555555?style=flat-square&logo=opencode&logoColor=white"/>
+</p>
+
 AI / Data Science
 
 <p align="left">
