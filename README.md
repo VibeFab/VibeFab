@@ -14,10 +14,9 @@
   </a>
 </p>
 
-> Solving manufacturing challenges with data-driven insights.
+> Working as a Forward Deployed Engineer (FDE) to solve manufacturing challenges.
 >
-> Building AI agents to automate manufacturing workflows.
-
+> Turning shop-floor problems into AI-driven solutions and intelligent agents.
 ---
 
 ### 👨‍💻 Professional Profile
