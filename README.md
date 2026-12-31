@@ -1,105 +1,63 @@
-# 🚀 VibeFab
+### Hi 👋, I'm VibeFab(장용철) 👌
 
-<h3>AI × Data × Manufacturing</h3>
+---
 
 <p>
   <a href="https://github.com/vibefab">
-    <img src="https://img.shields.io/badge/GITHUB-VIBEFAB-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/ds2man/">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://linkedin.com/in/vibefab/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://ds2man.github.io/">
+    <img src="https://img.shields.io/badge/HOMEPAGE-1817155?style=for-the-badge&logo=HomePage&logoColor=white" />
   </a>
 </p>
 
-> Building intelligence for smart manufacturing.
+> Solving manufacturing challenges with data-driven insights.
 >
-> Semiconductor Manufacturing · Data Science · Agentic AI
+> Building AI agents to automate manufacturing workflows.
 
 ---
 
-## 🚀 Now
+🚀 Now
+- 🏭 **Samsung Electronics** - Forward Deployed Engineer (FDE) | Manufacturing AI Solutions
+    - 🔍 Identifying manufacturing challenges and driving data-driven improvements
+    - 🤖 Developing Agentic AI solutions for intelligent manufacturing and workflow automation
 
-- 🏭 **Samsung Electronics** — Manufacturing SW & AI
-- 🤖 Exploring Agentic AI and Multi-Agent Systems
-- 📊 Transforming manufacturing data into actionable intelligence
-- ⚡ Building AI-powered applications and automation systems
-
----
-
-## 📜 Career Journey
-
+📜 Career
 - 💻 **Manufacturing Software Engineering**
-  - Semiconductor equipment control and manufacturing systems
+  - Semiconductor equipment control, data traceability and equipment analysis systems
 - 📊 **Data Science & Machine Learning**
-  - Equipment failure prediction and quality analytics
+  - Equipment failure prediction, process data analytics and deep learning-based quality inspection
 - 🤖 **AI Solution Development**
-  - AI-driven manufacturing solutions and Agentic AI
+  - Translating manufacturing challenges into practical AI solutions and Agentic AI applications
+
+🎓 Learning & Background
+- 📅 FE Leader(Equipment S/W) Program (2012)
+- 🎓 Seoul National University – Samsung DS2 Program(2018)
+- 🔬 20 Years of Semiconductor Manufacturing & Software Engineering Experience
+
+📢 Lectures & Mentoring
+- AI Development Training (SSP+) - Hands-on LLM Application Development with OpenCode (2026–Present)
+- T-Expert Program - Applied Statistics Training (2021–Present)
+- Statistics Training for Samsung Employees - Practical Statistics Using Equipment Data (2019–Present)
 
 ---
 
-## 🎯 What I Build
-
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <h2>🏭</h2>
-      <b>Manufacturing AI</b>
-      <br/><br/>
-      Predictive Maintenance
-      <br/>
-      Equipment Analytics
-      <br/>
-      Quality Prediction
-      <br/>
-      Process Optimization
-    </td>
-    <td width="33%" align="center">
-      <h2>📊</h2>
-      <b>Data Science</b>
-      <br/><br/>
-      Statistics & ML
-      <br/>
-      Deep Learning
-      <br/>
-      Computer Vision
-      <br/>
-      Time Series
-    </td>
-    <td width="33%" align="center">
-      <h2>🤖</h2>
-      <b>Agentic AI</b>
-      <br/><br/>
-      LLM & RAG
-      <br/>
-      GraphRAG
-      <br/>
-      Multi-Agent
-      <br/>
-      MCP & Automation
-    </td>
-  </tr>
-</table>
+<div style="display: flex; justify-content: flex-start; gap: 20px;">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vibefab" alt="vibefab" />
+</div>
 
 ---
 
-## 🎓 Learning & Background
+### 🛠️ My tech stack
 
-- 🎓 Seoul National University – Samsung DS2
-- 📚 Statistics, Machine Learning & Deep Learning
-- 📅 Data Science Innovation Expert Program (2018)
-- 🔬 Semiconductor Manufacturing & AI Innovation
-
----
-
-## 🛠️ Languages and Tools
-
-### AI / Data Science
+AI / Data Science
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark" />
-</p>
-
-<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
@@ -108,51 +66,26 @@
   <img src="https://img.shields.io/badge/MCP-555555?style=flat-square"/>
 </p>
 
-### Backend / Infrastructure
+Backend / Infrastructure
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,docker,kubernetes,mysql,git&theme=dark" />
-</p>
-
-<p align="left">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white"/>
   <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white"/>
   <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 </p>
 
-### Frontend / Development
+Frontend / Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,typescript,svelte,vite,html,css&theme=dark" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
 </p>
 
-### Other Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs&theme=dark" />
-</p>
-
----
-
-## 🌱 My Philosophy
-
-<h3 align="center">
-  From Data to Intelligence.<br/>
-  From Intelligence to Action.
-</h3>
-
-<p align="center">
-  Turning manufacturing challenges into AI-powered solutions.
-</p>
-
----
-
-<p align="center">
-  <a href="https://github.com/vibefab">
-    <img src="https://img.shields.io/badge/Explore-VibeFab-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <sub>VibeFab · AI-Powered Smart Manufacturing</sub>
-</p>
