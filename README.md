@@ -22,22 +22,22 @@
 ### 👨‍💻 Professional Profile
 
 🚀 Now
-- 🏭 **Samsung Electronics** - Forward Deployed Engineer (FDE) | Manufacturing AI Solutions
-    - 🔍 Identifying manufacturing challenges and driving data-driven improvements
-    - 🤖 Developing Agentic AI solutions for intelligent manufacturing and workflow automation
+- Samsung Electronics Forward Deployed Engineer (FDE) | Manufacturing AI Solutions
+    - Identifying manufacturing challenges and driving data-driven improvements
+    - Developing Agentic AI solutions for intelligent manufacturing and workflow automation
 
 📜 Career
-- 🤖 **AI Solution Development**
-  - Translating manufacturing challenges into practical AI solutions and Agentic AI applications
-- 📊 **Data Science & Machine Learning**
-  - Equipment failure prediction, process data analytics and deep learning-based quality inspection
-- 💻 **Manufacturing Software Engineering**
-  - Semiconductor equipment control, data traceability and equipment analysis systems
+- AI Solution Development
+    - Translating manufacturing challenges into practical AI solutions and Agentic AI applications
+- Data Science & Machine Learning
+    - Equipment failure prediction, process data analytics and deep learning-based quality inspection
+- Manufacturing Software Engineering
+    - Semiconductor equipment control, data traceability and equipment analysis systems
 
 🎓 Learning & Background
-- 🎓 Seoul National University – Samsung DS2 Program(2018)
-- 📅 FE Leader(Equipment S/W) Program (2012)
-- 🔬 20 Years of Semiconductor Manufacturing & Software Engineering Experience
+- Seoul National University – Samsung DS2 Program(2018)
+- FE Leader(Equipment S/W) Program (2012)
+- 20 Years of Semiconductor Manufacturing & Software Engineering Experience
 
 📢 Lectures
 - AI Development Training (SSP+) - Hands-on LLM Application Development with OpenCode (2026–Present)
@@ -48,11 +48,11 @@
 
 ### 🏆 Awards & Recognition
 
-- **2023 Data Science Festival** - Good Practice Award
+- 2023 Data Science Festival - Good Practice Award
   - Host : Samsung Electronics Memory Division, led by the Division Head
   - Topic : ML/Statistics based Machine Failure Prediction
 
-- **2017 TSP Paper Competition** - Bronze Award
+- 2017 TSP Paper Competition - Bronze Award
   - Host : Samsung Electronics TSP Division
   - Topic : Development of Machine Analysis System
 
