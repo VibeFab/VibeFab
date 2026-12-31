@@ -20,6 +20,8 @@
 
 ---
 
+### 👨‍💻 Professional Profile
+
 🚀 Now
 - 🏭 **Samsung Electronics** - Forward Deployed Engineer (FDE) | Manufacturing AI Solutions
     - 🔍 Identifying manufacturing challenges and driving data-driven improvements
@@ -38,10 +40,22 @@
 - 📅 FE Leader(Equipment S/W) Program (2012)
 - 🔬 20 Years of Semiconductor Manufacturing & Software Engineering Experience
 
-📢 Lectures & Mentoring
+📢 Lectures
 - AI Development Training (SSP+) - Hands-on LLM Application Development with OpenCode (2026–Present)
 - T-Expert Program - Applied Statistics Training (2021–Present)
 - Statistics Training for Samsung Employees - Practical Statistics Using Equipment Data (2019–Present)
+
+---
+
+### 🏆 Awards & Recognition
+
+- **2023 Data Science Festival** - Good Practice Award
+  - Host : Samsung Electronics Memory Division, led by the Division Head
+  - Topic : ML/Statistics based Machine Failure Prediction
+
+- **2017 TSP Paper Competition** - Bronze Award
+  - Host : Samsung Electronics TSP Division
+  - Topic : Development of Machine Analysis System
 
 ---
 
