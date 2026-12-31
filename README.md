@@ -40,9 +40,12 @@
 - 20 Years of Semiconductor Manufacturing & Software Engineering Experience
 
 📢 Lectures
-- AI Development Training (SSP+) - Hands-on LLM Application Development with OpenCode (2026 ~ Present)
-- T-Expert Program - Applied Statistics Training (2021 ~ Present)
-- Statistics Training for Samsung Employees - Practical Statistics Using Equipment Data (2019 ~ Present)
+- AI Development Training (SSP+)
+  - Hands-on LLM Application Development with OpenCode (2026 ~ Present)
+- T-Expert Program
+  - Applied Statistics Training (2021 ~ Present)
+- Statistics Training for Samsung Employees
+  - Practical Statistics Using Equipment Data (2019 ~ Present)
 
 ---
 
