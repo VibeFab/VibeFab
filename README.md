@@ -38,8 +38,8 @@
 </p>
 <br>
 <div style="display: flex; justify-content: center; gap: 20px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=ds2man&show_icons=true&theme=highcontrast" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ds2man&" alt="ds2man" />
+  <img src="https://github-readme-stats.vercel.app/api?username=vibefab&show_icons=true&theme=highcontrast" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vibefab&" alt="vibefab" />
 </div>
 <!---
 🔗 중요 사이트들
