@@ -35,7 +35,7 @@
     - Semiconductor equipment control, data traceability and equipment analysis systems
 
 🎓 Learning & Background
-- Seoul National University – Samsung DS2 Program(2018)
+- Samsung & Seoul National University Data Scientist Program(2018)
 - FE Leader(Equipment S/W) Program (2012)
 - 20 Years of Semiconductor Manufacturing & Software Engineering Experience
 
