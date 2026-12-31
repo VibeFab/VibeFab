@@ -22,7 +22,7 @@
 ### 👨‍💻 Professional Profile
 
 🚀 Now
-- Samsung Electronics Forward Deployed Engineer (FDE) | Manufacturing AI Solutions
+- Samsung Electronics Forward Deployed Engineer (FDE) & Data Scientist
     - Identifying manufacturing challenges and driving data-driven improvements
     - Developing Agentic AI solutions for intelligent manufacturing and workflow automation
 
