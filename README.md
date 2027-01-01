@@ -9,7 +9,7 @@
   <a href="https://linkedin.com/in/vibefab/">
     <img src="https://img.shields.io/badge/LINKEDIN-173B63?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://ds2man.github.io/">
+  <a href="https://vibefab-fde.com/">
     <img src="https://img.shields.io/badge/HOMEPAGE-164E46?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
