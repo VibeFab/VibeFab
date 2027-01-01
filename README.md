@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://vibefab-fde.com/">
-    <img src="https://img.shields.io/badge/HOMEPAGE-B49AFF?style=for-the-badge&logo=googlechrome&logoColor=black" />
+    <img src="https://img.shields.io/badge/VIBEFAB-B49AFF?style=for-the-badge&logo=googlechrome&logoColor=black" />
   </a>
 </p>
 
